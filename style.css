@@ -1,11 +1,19 @@
+:root {
+    --bg: rgb(152, 251, 152);
+    --THATblue: rgb(0, 0, 200);
+    --THATpurple: rgb(160, 0, 180);
+}
+
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(152, 251, 152);
-    color: rgb(0, 0, 200);
+    background-color: var(--bg);
+    background-image: url('g.jpg');
+    cursor: url('https://img.icons8.com/?size=32&id=Kwms9QBiZhG2&format=png&color=000000') 25 10, auto;
+    color: var(--THATblue);
 }
 
 h1, h2, h3 {
-    color: rgb(140, 0, 175);
+    color: var(--THATpurple);
     text-align: center;
 }
 
@@ -35,5 +43,7 @@ a:hover {
 }
 
 img {
-    width: 19200px;
+    width: 600px;
+    border: 3px solid var(--THATblue);
+    border-radius: 8px;
 }
